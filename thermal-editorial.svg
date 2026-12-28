@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 650" fill="none">
+<defs>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#abb2aa" stroke-width=".65" opacity=".28"/></pattern>
+ <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><line y2="7" stroke="#213e45" stroke-width=".8" opacity=".45"/></pattern>
+ <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eccd99"/><stop offset=".52" stop-color="#dba275"/><stop offset="1" stop-color="#b54e36"/></linearGradient>
+ <linearGradient id="cool" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9c3bf"/><stop offset="1" stop-color="#68898d"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#dc8b59" stop-opacity=".55"/><stop offset="1" stop-color="#dc8b59" stop-opacity="0"/></radialGradient>
+ <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<path fill="#dde0d6" d="M0 0H980V650H0z"/><path fill="url(#grid)" d="M0 0H980V650H0z"/>
+<circle cx="490" cy="336" r="265" fill="url(#halo)"/>
+<g stroke="#919e96" stroke-width="1" opacity=".65"><circle cx="490" cy="325" r="263"/><circle cx="490" cy="325" r="226" stroke-dasharray="4 6"/><path d="M490 34V616M100 325H880"/><path d="M102 105h75M102 105v75M878 545h-75M878 545v-75" stroke="#536b65"/></g>
+<!-- base foundation and cut-away building -->
+<g stroke="#344e4c" stroke-linejoin="round" stroke-width="1.7">
+ <path d="M196 419 574 243 816 369 439 558Z" fill="#a9b3a8"/>
+ <path d="M196 419 439 558 439 572 196 433Z" fill="#758d88"/>
+ <path d="M439 558 816 369 816 383 439 572Z" fill="#607d7b"/>
+ <path d="M240 388 570 234 771 344 444 508Z" fill="#d4cab2"/>
+ <!-- back wall and right side -->
+ <path d="M240 388 240 226 570 74 570 234Z" fill="url(#cool)"/>
+ <path d="M570 74 771 184 771 344 570 234Z" fill="#77999b"/>
+ <path d="M240 226 570 74 771 184 753 194 570 95 258 238Z" fill="#e2e8db"/>
+ <!-- room floors -->
+ <path d="M241 388 408 311 609 422 443 507Z" fill="url(#warm)"/>
+ <path d="M408 311 570 234 771 344 609 422Z" fill="#c5c9b0"/>
+ <path d="M335 343 501 264 596 317 431 398Z" fill="#d78b5d" stroke="none"/>
+ <!-- interior partition, low cut-wall -->
+ <path d="M408 311 408 252 609 363 609 422Z" fill="#d7d7bf"/>
+ <path d="M408 252 422 245 623 357 609 363Z" fill="#f0e8d0"/>
+ <path d="M609 363 623 357 623 415 609 422Z" fill="#82978d"/>
+ <path d="M443 507 443 459 771 295 771 344Z" fill="#9caaa0"/>
+ <path d="M443 459 457 452 771 295 771 310 457 467Z" fill="#e9e8d6"/>
+ <!-- side floor cut-through -->
+ <path d="M240 388 443 507 443 459 240 340Z" fill="#b3bdb0"/>
+ <path d="M240 340 254 333 457 452 443 459Z" fill="#f0e9d5"/>
+ <path d="M240 388 443 507 443 518 240 400Z" fill="url(#hatch)"/>
+ <!-- structural framing -->
+ <path d="M240 226 240 388M408 149 408 311M570 74 570 234M771 184 771 344" stroke="#435b57" stroke-width="3.2"/>
+ <path d="M241 277 571 125 771 235" stroke="#415d5a" opacity=".65" stroke-dasharray="5 5"/>
+ <!-- windows -->
+ <path d="M281 252 370 211 370 279 281 321Z" fill="#40676b"/>
+ <path d="M289 256 363 222 363 273 289 308Z" fill="#a4c2c4"/>
+ <path d="M326 238 326 290M289 281 363 247" stroke="#49696c"/>
+ <path d="M618 124 714 177 714 251 618 198Z" fill="#415f65"/>
+ <path d="M626 136 706 180 706 239 626 195Z" fill="#b2c4c0"/>
+ <path d="M667 158 667 217M626 166 706 210" stroke="#4b686b"/>
+</g>
+<!-- thermal field projected across cut-away room, not numerical data -->
+<g stroke="#9b4936" stroke-width="1.5" opacity=".72">
+ <path d="M264 385Q351 295 439 335T592 423" />
+ <path d="M286 394Q352 320 439 350T565 437"/>
+ <path d="M311 408Q366 344 434 367T541 451"/>
+ <path d="M339 425Q376 375 435 386T513 465"/>
+ <path d="M369 444Q398 403 445 409T484 474"/>
+</g>
+<g stroke="#527c82" stroke-width="1.2" opacity=".65" stroke-dasharray="4 4"><path d="M250 216Q203 306 256 351"/><path d="M772 175Q840 260 783 337"/><path d="M587 85Q671 54 752 137"/></g>
+<!-- annotations -->
+<g stroke="#405b56" stroke-width="1.1" fill="none"><path d="M335 251 201 166 98 166"/><circle cx="335" cy="251" r="3" fill="#405b56"/><path d="M590 362 790 472 883 472"/><circle cx="590" cy="362" r="3" fill="#405b56"/><path d="M419 407 188 506 77 506"/><circle cx="419" cy="407" r="3" fill="#405b56"/></g>
+<g fill="#344e4c" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.4"><text x="98" y="156">EXTERIOR</text><text x="784" y="462">PARTITION</text><text x="77" y="496">HEAT FIELD</text><text x="32" y="37">THERMAL SHELTER / CUTAWAY STUDY</text><text x="948" y="37" text-anchor="end">CONCEPT</text><text x="32" y="620">COLD</text><text x="243" y="620">WARM</text></g>
+<g><path d="M32 596H80V605H32Z" fill="#638d95"/><path d="M80 596H128V605H80Z" fill="#91b1ae"/><path d="M128 596H176V605H128Z" fill="#c7c5a4"/><path d="M176 596H224V605H176Z" fill="#dd9b70"/><path d="M224 596H272V605H224Z" fill="#b6583e"/></g>
+<rect width="980" height="650" filter="url(#paper)" opacity=".035"/>
+</svg>
